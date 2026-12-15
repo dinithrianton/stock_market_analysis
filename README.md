@@ -1,6 +1,6 @@
 # stock_market_analysis
 
-This is a BI analysis data querying and visualization portfolio project on the subject of S&P 500 Stock Prices, a dataset sourced from the Investor's Exchange and retrieved by Maven Analytics. Attached are the SQL code file and the following links to the interactive dashboards and Google Sheets Stock Price Gain Tracker.
+This is a BI analysis data querying and visualization portfolio project on the subject of S&P 500 Stock Prices, a dataset sourced from the Investor's Exchange and retrieved by Maven Analytics. Attached are the SQL code file and the following links to the interactive dashboards and Google Sheets Stock Price Gain Tracker, for your reference.
 
 Tools utilized: Tableau Public Desktop, SQLite, DB Browser for SQLite, Google Sheets
 
